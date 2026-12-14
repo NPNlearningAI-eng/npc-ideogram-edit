@@ -49,7 +49,9 @@ Add one small Vietnamese bánh mì street cart in the background, on the far sid
 - **Gọi tên biển bằng đặc điểm riêng** để model sửa đúng biển: "the tall, narrow vertical neon sign with the glowing blue frame on the building at the upper left".
 - Ghi cỡ biển so với vật có sẵn ("as wide as the back of the car"). Biển nhỏ thì chữ nhỏ và dễ sai.
 - **Biển dọc:** liệt kê từng chữ cái ("C, then À, then P, then H, then Ê, five letters stacked"). Ghi "two lines" thì model xếp mỗi từ một dòng.
-  - Bẫy đã gặp: biển ra **thừa một chữ H** (C-À-P-H-H-Ê). Luôn đếm số chữ cái khi soát.
+  - **Cho biển co theo số chữ:** "adjust the width of the sign to fit perfectly to five letters".
+  - Biển dài hơn số chữ thì Ideogram **lấp chỗ trống bằng chữ thừa**. Đã gặp C-À-P-H-H-Ê khi giữ nguyên biển cũ cao 6 ô chữ. Luật chung: **khung chữ phải vừa với số chữ**, ô hẹp thì chữ bị co hoặc xếp dọc, ô dư thì chữ bị lặp.
+  - Luôn đếm số chữ cái khi soát.
 - **Sai dấu, thiếu hay thừa chữ: đổi seed trước.** Ép "letters filling the whole sign" làm méo chữ ("CA PHL"). Biển "CÀ PHÊ" cần 5 lần chạy, seed 7 mới đúng.
 - Chữ ở hậu cảnh có xóa phông (DOF) thì mờ là tự nhiên. Không cần cố cho nét.
 - **Soát:** cắt phóng to vùng chữ (`scripts/zoom_crop.py`), đọc từng chữ cái, từng dấu, rồi mới kết luận.

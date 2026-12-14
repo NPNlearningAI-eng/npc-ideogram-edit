@@ -12,7 +12,8 @@
 | Ảnh ra gần như không đổi | Thay đổi quá nhỏ hoặc trùng màu (dưới ngưỡng Snapback); hoặc việc model không làm được | Tắt Snapback để xem bản gốc của model; bật Magic; đổi cách nói |
 | Hoa văn hoặc màu cũ quay lại trên đồ mới | Màu mới gần màu cũ, Snapback chép lại | Tắt Snapback |
 | Chữ trắng mảnh trên nền sáng bị đứt | Snapback xóa nét mảnh | Tắt Snapback hoặc hạ threshold |
-| Sai dấu, thiếu hay thừa chữ cái | Seed; biển nhỏ; chữ ở vùng xóa phông | Đổi seed trước; ghi cỡ biển; biển dọc thì liệt kê từng chữ cái và đếm khi soát |
+| Thừa chữ cái (C-À-P-H-H-Ê) | Biển dài hơn số chữ, model lấp chỗ trống | "adjust the width of the sign to fit perfectly to N letters" |
+| Sai dấu, thiếu chữ cái | Seed; biển nhỏ; chữ ở vùng xóa phông | Đổi seed trước; ghi cỡ biển; biển dọc thì liệt kê từng chữ cái và đếm khi soát |
 | Chữ méo ("CA PHL") | Ép "fill the whole sign" | Bỏ câu ép, đổi seed |
 | Biển dọc ra mỗi từ một dòng | Ghi "two lines" | Liệt kê từng chữ cái, "stacked in a single column" |
 | Phụ kiện bị bỏ mất (nón) | Magic Prompt viết lại và bỏ chi tiết | Tắt Magic, giữ prompt kỹ |

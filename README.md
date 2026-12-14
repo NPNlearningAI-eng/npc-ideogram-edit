@@ -16,7 +16,7 @@ Skill rút ra từ Ep5 series AI Local của kênh **NPC học dùng AI**: kho�
   - Lấy ánh sáng từ cảnh để vật mới hòa vào ảnh.
 - **Đổi trang phục:** khuôn prompt 4 phần, cách chọn ảnh mẫu, cách cứu ca "đầu to thân bé" và ca "cắt dán".
 - **Chữ tiếng Việt trên ảnh:** biển dọc, sai dấu, thừa chữ cái, và cách soát.
-- **Bảng chẩn đoán** 16 lỗi hay gặp.
+- **Bảng chẩn đoán** 17 lỗi hay gặp.
 - **Prompt mẫu:** trọn chuỗi 15 lượt và 4 ca đổi trang phục.
 - **2 script Python:** `zoom_crop.py` phóng to vùng chữ để soát dấu; `drift_psnr.py` đo độ trôi màu qua nhiều lượt.
 
