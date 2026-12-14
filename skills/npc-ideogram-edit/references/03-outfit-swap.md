@@ -8,7 +8,24 @@ Nối ảnh: slot 1 (image 1) = ảnh người; slot 2 (image 2) = ảnh trang p
 - **Ảnh có người mặc:** model lấy luôn mặt người mẫu, có khi lấy cả dáng, túi xách, thậm chí dán cả nền. **Cắt bỏ đầu người mẫu** trước khi nạp thì dùng được (`user-verified`).
 - Xóa watermark, chữ trên ảnh mẫu trước khi nạp.
 
-## Khuôn prompt 4 phần (12/12 ca đạt, `user-verified`)
+## Cách nhanh: prompt tiếng Việt + Magic Prompt (`user-verified`)
+
+Bật Magic Prompt và Snapback, viết ngắn bằng tiếng Việt như khi nhờ Nano Banana 3. Magic Prompt tự nhìn ảnh, tự tả lại dáng và chuyển thành JSON tiếng Anh. Đã thử 8 ca (2 ảnh gốc × 4 bộ: nhật bình xanh, nhật bình trắng, siêu anh hùng, công sở): ra ngang NB3, giữ mặt, dáng, nón và nền, ảnh giữ đúng độ phân giải gốc. NB3 thì trả ảnh nhỏ hơn và có dấu ✦.
+
+Prompt đã dùng: câu chung, rồi phần riêng của từng ca.
+
+```text
+Thay trang phục của cô gái trong ảnh 1 bằng bộ đồ trong ảnh 2 (ảnh 2 chỉ là bộ đồ trên ma-nơ-canh). Giữ nguyên gương mặt, tóc, hoa tai, dáng người, tay, bối cảnh, ánh sáng, khung hình và tỉ lệ ảnh 1. Bộ đồ phải mặc vừa người và theo đúng dáng của cô ấy. Áo dài nhung đỏ, hai vạt bay và quần lụa vàng thay hết bằng áo nhật bình xanh và váy trắng; tà áo và tay áo rộng bay theo gió sang phải. Đội nón quai thao dẹt trên búi tóc, quai đen buông xuống cằm, tua xanh rủ hai bên.
+```
+
+Phần riêng vẫn theo các luật ở khuôn tiếng Anh bên dưới:
+- nói rõ đồ cũ "thay hết";
+- tả hướng gió;
+- tả nón bằng hình dạng ("dẹt", "trên búi tóc").
+
+Ca nào hỏng thì chuyển sang khuôn tiếng Anh 4 phần bên dưới.
+
+## Khuôn prompt 4 phần, tiếng Anh, kiểm soát từng chi tiết (12/12 ca đạt, `user-verified`)
 
 1. **Câu mở:**
    ```text

@@ -23,7 +23,7 @@ Nhãn chứng cứ: `user-verified` (render đạt, user xác nhận), `observed
 ## Thiết lập mặc định (user-verified)
 
 **Prompt tự nhiên + Magic Prompt BẬT + Snapback BẬT**, mỗi lượt một thay đổi, ảnh ra lượt trước làm ảnh vào lượt sau.
-- Magic Prompt để Ideogram tự viết lại câu lệnh thành dạng cấu trúc (JSON) mà model hiểu tốt nhất.
+- Magic Prompt để Ideogram tự viết lại câu lệnh thành dạng cấu trúc (JSON) mà model hiểu tốt nhất. **Câu lệnh tiếng Việt cũng được:** Magic Prompt tự chuyển sang JSON tiếng Anh. Đã thử đổi trang phục 8 ca bằng đúng prompt tiếng Việt viết cho Nano Banana 3, kết quả ngang NB3 (`user-verified`). Muốn kiểm soát từng chi tiết thì vẫn nên viết tiếng Anh theo luật ở `02`.
 - Snapback dán lại đúng điểm ảnh gốc ở mọi vùng không sửa, nên sửa chồng 15 lượt mà ảnh không xuống cấp.
 - Đổi sang Magic TẮT khi cần giữ đúng từng chữ (vị trí, kích thước, phụ kiện bị bỏ mất). Đổi sang Snapback TẮT khi màu mới gần màu cũ hoặc vật thêm vào cần hòa ánh sáng xung quanh. Chi tiết ở `01`.
 
