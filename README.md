@@ -25,7 +25,7 @@ Trợ lý trao đổi với bạn bằng tiếng Việt, còn prompt cho Ideogra
 
 ## Workflow ComfyUI kèm theo
 
-`workflows/ideogram-4.6-edit-npc-2-che-do.json` là template "Ideogram 4.6: Image Edit" có thêm **công tắc kích thước ảnh ra**. Workflow chỉ dùng node có sẵn trong ComfyUI, không phải cài thêm gì.
+`workflows/ideogram-4.6-edit-npc-2-che-do.json` là template "Ideogram 4.6: Image Edit" có thêm **công tắc kích thước ảnh ra**. Workflow dùng node có sẵn trong ComfyUI, trừ một node cần cài thêm gói **rgthree-comfy**: node **Image Comparer (rgthree)**, dùng để so ảnh gốc với ảnh sửa. Lý do không dùng node so ảnh có sẵn của template: node đó chỉ chạy khi bật giao diện Nodes 2.0, mà bật Nodes 2.0 dễ làm hỏng một số custom node khác. Nếu không muốn cài rgthree, xóa node này đi là workflow vẫn chạy bình thường.
 
 - **Tắt (mặc định):** ảnh ra cùng cỡ ảnh gốc, có Snapback. Dùng cho đổi trang phục, thêm vật, đổi màu, đổi chữ, sửa chồng nhiều lượt.
 - **Bật:** ảnh ra theo node **Size** (tỉ lệ + megapixel), không qua Snapback. Ví dụ: ảnh nhân vật 2:3 mà muốn ra cảnh 16:9.

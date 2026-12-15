@@ -1094,7 +1094,9 @@
      "localized_name": "images",
      "name": "images",
      "type": "IMAGE",
-     "links": []
+     "links": [
+      96
+     ]
     }
    ],
    "widgets_values": [
@@ -1402,7 +1404,8 @@
      "links": [
       29,
       41,
-      43
+      43,
+      104
      ]
     },
     {
@@ -2657,6 +2660,57 @@
    "title": "Hướng dẫn công tắc",
    "color": "#432",
    "bgcolor": "#653"
+  },
+  {
+   "id": 89,
+   "type": "Image Comparer (rgthree)",
+   "pos": [
+    3976.460963222939,
+    186.87345750222383
+   ],
+   "size": [
+    733.7773467749824,
+    769.7469150044477
+   ],
+   "flags": {},
+   "order": 37,
+   "mode": 0,
+   "properties": {
+    "cnr_id": "rgthree-comfy",
+    "ver": "1.0.2610300006",
+    "comparer_mode": "Slide",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "8.0.2",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "inputs": [
+    {
+     "dir": 3,
+     "name": "image_a",
+     "type": "IMAGE",
+     "link": 104
+    },
+    {
+     "dir": 3,
+     "name": "image_b",
+     "type": "IMAGE",
+     "link": 96
+    }
+   ],
+   "outputs": [
+    {
+     "dir": 4,
+     "name": "images",
+     "shape": 3,
+     "type": "IMAGE",
+     "links": null
+    }
+   ],
+   "widgets_values": [
+    []
+   ]
   }
  ],
  "links": [
@@ -3074,6 +3128,22 @@
    0,
    59,
    7,
+   "IMAGE"
+  ],
+  [
+   96,
+   18,
+   0,
+   89,
+   1,
+   "IMAGE"
+  ],
+  [
+   104,
+   55,
+   0,
+   89,
+   0,
    "IMAGE"
   ]
  ],
