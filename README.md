@@ -18,9 +18,20 @@ Skill rút ra từ Ep5 series AI Local của kênh **NPC học dùng AI**: kho�
 - **Chữ tiếng Việt trên ảnh:** biển dọc, sai dấu, thừa chữ cái, và cách soát.
 - **Bảng chẩn đoán** 17 lỗi hay gặp.
 - **Prompt mẫu:** trọn chuỗi 15 lượt và 4 ca đổi trang phục.
+- **Workflow ComfyUI** có công tắc giữ cỡ ảnh gốc / đổi kích thước (xem mục bên dưới).
 - **2 script Python:** `zoom_crop.py` phóng to vùng chữ để soát dấu; `drift_psnr.py` đo độ trôi màu qua nhiều lượt.
 
 Trợ lý trao đổi với bạn bằng tiếng Việt, còn prompt cho Ideogram viết bằng tiếng Anh. Chữ cần hiện trên ảnh giữ nguyên tiếng Việt có dấu.
+
+## Workflow ComfyUI kèm theo
+
+`workflows/ideogram-4.6-edit-npc-2-che-do.json` là template "Ideogram 4.6: Image Edit" có thêm **công tắc kích thước ảnh ra**. Workflow chỉ dùng node có sẵn trong ComfyUI, không phải cài thêm gì.
+
+- **Tắt (mặc định):** ảnh ra cùng cỡ ảnh gốc, có Snapback. Dùng cho đổi trang phục, thêm vật, đổi màu, đổi chữ, sửa chồng nhiều lượt.
+- **Bật:** ảnh ra theo node **Size** (tỉ lệ + megapixel), không qua Snapback. Ví dụ: ảnh nhân vật 2:3 mà muốn ra cảnh 16:9.
+- Giữ cỡ gốc mà vẫn muốn tắt Snapback: chọn node Snapback, bấm **Ctrl+B**.
+
+Mở bằng kéo file vào ComfyUI (≥ 0.48). Chọn lại ảnh ở các node Load Image, và kiểm tra tên file model trong các node Loader khớp với máy bạn. File workflow không chứa model.
 
 ## Cài đặt: tải ZIP rồi nhờ trợ lý tự cài
 

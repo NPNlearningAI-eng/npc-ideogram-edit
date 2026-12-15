@@ -28,6 +28,13 @@
 - Cấm đem model đi làm dịch vụ cloud hay API cho người khác dùng.
 - Đọc bản gốc trước khi dùng.
 
+**Workflow kèm repo** (`workflows/ideogram-4.6-edit-npc-2-che-do.json`, `user-verified`): template trên, thêm một công tắc Boolean "ĐỔI KÍCH THƯỚC ẢNH RA" điều khiển 4 node If/Else Switch (node core, chỉ chạy nhánh được chọn).
+- **Latent vào sampler:** `empty_latent` của Reference Multi Latent (cỡ ảnh gốc), hoặc Empty Flux 2 Latent theo node Size.
+- **Width/height cho Ideogram4Scheduler và Magic Prompt:** lấy từ Get Image Size, hoặc từ Resolution Selector. Scheduler phải nhận đúng kích thước của latent.
+- **Ảnh ra:** qua Snapback, hoặc lấy thẳng từ VAE Decode. Snapback cần ảnh ra cùng cỡ ảnh gốc, nên khi đổi kích thước thì phải bỏ Snapback.
+
+Giữ cỡ gốc mà tắt Snapback: bypass node Snapback (Ctrl+B).
+
 ## Magic Prompt
 
 - **Là gì:** node `Ideogram46MagicPrompt`, dùng chính Qwen3-VL + LoRA để viết lại câu lệnh của bạn thành JSON `instruction_caption` (thay gì, giữ gì, đổi style gì). Node có nhìn ảnh gốc. Thêm khoảng 5–8 s mỗi lượt.
